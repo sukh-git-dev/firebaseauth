@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550218889969",
+    "project_id": "fluttertast-da4bc",
+    "storage_bucket": "fluttertast-da4bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550218889969:android:77e5164e886b76a4b00750",
+        "android_client_info": {
+          "package_name": "com.app.firebaseauth.firebaseauth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkacfBlzSey5SZxpacPnq8GsXwqnJ6-74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

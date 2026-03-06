@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Current app flow does not use Firebase Auth yet.
+    // Keep this rule only for development/demo and tighten before production.
+    match /users/{userId} {
+      allow read, write: if true;
+    }
+  }
+}
